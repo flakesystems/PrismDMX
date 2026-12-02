@@ -1,4 +1,4 @@
-# Issue Report — 2026-11-11
+# Issue Report — 2026-12-02
 
 Automatisch erstellter Bericht des Issue-Tracking-Laufs.
 
@@ -6,7 +6,7 @@ Automatisch erstellter Bericht des Issue-Tracking-Laufs.
 
 ## Überblick
 
-**Keine Änderungen** seit dem letzten Lauf (2026-10-28).
+**Keine Änderungen** seit dem letzten Lauf (2026-11-11).
 
 Alle 17 GitHub-Issues sind weiterhin geschlossen. Keine neuen offenen Issues, keine
 neuen nicht-automatisierten Kommentare auf geschlossenen Issues, die ein anhaltendes
@@ -40,16 +40,26 @@ Problem anzeigen.
 
 ## Neue Kommentare auf geschlossenen Issues
 
-Geprüft wurden #42 (zuletzt aktiv 2026-10-14) und #41 (zuletzt aktiv 2026-10-03).
-Beide neuesten Kommentare stammen vom Account-Inhaber selbst — kein externer
-Nutzerkommentar, der auf ein anhaltendes Problem hinweist.
+Alle Issues wurden auf neue Kommentare geprüft. Sämtliche Kommentare stammen
+vom Account-Inhaber (@Kuschelcraft) — kein externer Nutzerkommentar, der auf ein
+anhaltendes Problem hinweist.
+
+---
+
+## Offene Einträge in docs/ISSUES.md
+
+Zwei Einträge bleiben offen:
+
+- **B63** — Die Zeichnung des Pults im Controls-Menü ist falsch *(der Eigentümer wünscht dafür eine eigene Session)*
+- **B66** — Mehrere Funktionen liegen auf mehreren Tasten *(der Eigentümer korrigiert die Belegung selbst)*
 
 ---
 
 ## Bekannte-Fehler-Seite
 
 `docs/site/known-faults.en.md` und `docs/site/known-faults.de.md` sind aktuell.
-Kein Aktualisierungsbedarf.
+Beide offenen Einträge (B63 und B66) sind auf beiden Seiten verzeichnet. Der Test
+`the_known_faults_page_lists_the_faults_that_are_open` (`web/tests/site.rs`) besteht.
 
 ---
 
